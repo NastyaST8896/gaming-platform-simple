@@ -1,0 +1,691 @@
+@media (max-width: 1024px) {
+    body {
+        font-size: 14px
+    }
+
+    .section-subscribe {
+        padding: 40px 0 80px
+    }
+
+    .section-subscribe-title {
+        font-size: 30px;
+        line-height: 1.5
+    }
+
+    .section-subscribe-description {
+        margin-bottom: 38px;
+        line-height: 1.5
+    }
+
+    .section-subscribe .subscribe-form {
+        padding: 20px 26px
+    }
+
+    .section-subscribe .subscribe-form .subscribe-info {
+        max-width: 360px
+    }
+
+    .section-subscribe .subscribe-form .subscribe-info h2 {
+        font-size: 30px;
+        margin-bottom: 6px;
+        line-height: 1.3
+    }
+
+    .section-subscribe .subscribe-form .subscribe-info label {
+        font-size: 14px;
+        line-height: 1.3
+    }
+
+    .section-subscribe .subscribe-form .subscribe-input input {
+        height: 44px
+    }
+
+    .footer {
+        padding: 40px 0 0
+    }
+
+    .footer-content {
+        max-width: 1000px
+    }
+
+    .footer-content .footer-logo {
+        max-width: 280px;
+        gap: 8px
+    }
+
+    .footer-content .footer-logo .logo {
+        font-size: 22px
+    }
+
+    .footer-content .footer-about {
+        gap: 8px
+    }
+
+    .footer-content .footer-about h4 {
+        font-size: 15px
+    }
+
+    .footer-content .footer-about li {
+        line-height: 1.3
+    }
+
+    .footer-content .footer-contact {
+        gap: 8px;
+        max-width: 268px
+    }
+
+    .footer-content .footer-contact h4 {
+        font-size: 15px
+    }
+
+    .footer .copyright {
+        padding: 14px 0;
+        font-size: 11px;
+        line-height: 1.7
+    }
+
+    .home-page .section-intro {
+        padding: 40px 0
+    }
+
+    .home-page .section-intro-inner {
+        overflow-x: clip
+    }
+
+    .home-page .section-intro-inner .info-block {
+        max-width: 432px
+    }
+
+    .home-page .section-intro-inner .info-block h3 {
+        font-size: 16px;
+        line-height: 1.3;
+        margin-bottom: 8px
+    }
+
+    .home-page .section-intro-inner .info-block h1 {
+        font-size: 45px;
+        line-height: 1.3;
+        margin-bottom: 12px
+    }
+
+    .home-page .section-intro-inner .info-block p {
+        line-height: 1.8;
+        margin-bottom: 24px
+    }
+
+    .home-page .section-intro-inner .joystick {
+        width: 70%
+    }
+
+    .home-page .section-trending {
+        padding: 40px 0
+    }
+
+    .home-page .section-trending .section-header h2 {
+        font-size: 26px
+    }
+
+    .home-page .section-trending .games {
+        justify-content: space-evenly;
+        padding: 10px
+    }
+
+    .home-page .section-trending .games-card {
+        width: 22%
+    }
+
+    .home-page .section-trending .games-card .card-info {
+        font-size: 18px
+    }
+
+    .home-page .section-trending .games-card > img {
+        width: 100%
+    }
+
+    .home-page .section-promo {
+        padding: 40px 0 80px
+    }
+
+    .home-page .section-promo-title {
+        font-size: 34px;
+        line-height: 1.5;
+        margin: 0 auto 32px
+    }
+
+    .home-page .section-promo-info {
+        margin-left: 5%
+    }
+
+    .home-page .section-promo-info h3 {
+        font-size: 30px;
+        margin-bottom: 24px
+    }
+
+    .home-page .section-promo-info p {
+        line-height: 1.5
+    }
+
+    .home-page .section-promo .promo-img {
+        text-align: center
+    }
+
+    .home-page .section-promo .promo-img .spider-man {
+        width: 90%
+    }
+
+    .home-page .section-power {
+        padding: 40px 0
+    }
+
+    .home-page .section-power-title {
+        font-size: 28px;
+        line-height: 1.5;
+        margin: 0 auto 13px
+    }
+
+    .home-page .section-power-description {
+        line-height: 1.5;
+        margin: 0 auto 50px
+    }
+
+    .home-page .section-power-abilities {
+        row-gap: 30px
+    }
+
+    .home-page .section-power-abilities .abilities-card img:first-child {
+        margin-bottom: 16px
+    }
+
+    .home-page .section-power-abilities .abilities-card span {
+        text-align: center
+    }
+
+    .home-page .section-projects {
+        padding: 40px 0
+    }
+
+    .home-page .section-projects-inner .projects-header {
+        line-height: 1.5;
+        margin: 0 auto 36px
+    }
+
+    .home-page .section-projects-inner .projects-header .projects-title {
+        font-size: 28px
+    }
+
+    .home-page .section-projects-inner .projects-header p {
+        font-size: 12px
+    }
+
+    .about-page .section-intro {
+        padding: 60px 0
+    }
+
+    .about-page .section-intro-inner .info-block h4 {
+        line-height: 1.8;
+        margin-bottom: 18px
+    }
+
+    .about-page .section-intro-inner .info-block h1 {
+        font-size: 26px;
+        line-height: 1.5;
+        margin-bottom: 12px
+    }
+
+    .about-page .section-intro-inner .info-block p {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 24px
+    }
+
+    .about-page .section-intro-inner .games {
+        width: 370px
+    }
+
+    .about-page .section-intro-inner .games .swiper .controls {
+        width: 146px
+    }
+
+    .about-page .section-intro-inner .games .swiper .controls .button-prev {
+        padding: 20px 10px 20px 26px
+    }
+
+    .about-page .section-intro-inner .games .swiper .controls .button-next {
+        padding: 20px 26px 20px 10px
+    }
+
+    .about-page .section-work-with-us {
+        padding: 60px 0
+    }
+
+    .about-page .section-work-with-us-inner h3 {
+        font-size: 22px;
+        line-height: 1.5;
+        margin-bottom: 32px
+    }
+
+    .about-page .section-work-with-us-inner .work-items .work-item {
+        max-width: 280px;
+        width: 100%;
+        min-height: 250px;
+        height: 100%;
+        padding: 32px 18px;
+        margin: 0 10px
+    }
+
+    .about-page .section-work-with-us-inner .work-items .work-item div {
+        width: 120px
+    }
+
+    .about-page .section-hero {
+        padding-top: 60px
+    }
+
+    .about-page .section-hero-inner .hero-img img {
+        max-width: 496px;
+        width: 100%;
+        max-height: 490px;
+        height: 100%
+    }
+
+    .about-page .section-hero-inner .hero-info {
+        max-width: 400px;
+        height: auto
+    }
+
+    .about-page .section-hero-inner .hero-info h2 {
+        max-width: 380px;
+        font-size: 26px
+    }
+
+    .about-page .section-team {
+        padding: 80px 0 40px 0
+    }
+
+    .about-page .section-team .section-team-inner h3 {
+        font-size: 24px;
+        line-height: 1.5;
+        margin-bottom: 26px
+    }
+
+    .about-page .section-team .section-team-inner .team-members {
+        justify-content: space-evenly;
+        row-gap: 40px
+    }
+
+    .about-page .section-team .section-team-inner .team-members .team-member {
+        width: 40%
+    }
+}
+
+@media (max-width: 576px) {
+    .header .logo {
+        font-size: 28px
+    }
+
+    .header .nav {
+        display: none
+    }
+
+    .header .nav-phone {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 140px
+    }
+
+    .header .nav-phone .contact {
+        font-size: 12px;
+        color: #fff;
+        background-color: #fa9021;
+        padding: 6px 12px;
+        border: 0;
+        border-radius: 4px;
+        cursor: pointer
+    }
+
+    .header .nav-phone .contact:hover {
+        background-color: #e87000
+    }
+
+    .header .nav-phone .burger-toggle {
+        display: none
+    }
+
+    .header .nav-phone .burger-toggle:checked ~ label::after {
+        transform: rotate(45deg);
+        top: 10px
+    }
+
+    .header .nav-phone .burger-toggle:checked ~ label::before {
+        transform: rotate(-45deg);
+        top: 10px
+    }
+
+    .header .nav-phone .burger-toggle:checked ~ label span {
+        transform: rotate(-45deg)
+    }
+
+    .header .nav-phone .burger-toggle:checked ~ ul {
+        top: 80px;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        transition: .5s
+    }
+
+    .header .nav-phone .burger-toggle:checked body {
+        overflow: hidden
+    }
+
+    .header .nav-phone label {
+        display: block;
+        position: relative;
+        width: 30px;
+        height: 22px
+    }
+
+    .header .nav-phone label::after, .header .nav-phone label::before, .header .nav-phone label span {
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        background-color: #fff
+    }
+
+    .header .nav-phone label::after {
+        content: "";
+        bottom: 0;
+        border-radius: 2px
+    }
+
+    .header .nav-phone label::before {
+        content: "";
+        top: 0;
+        border-radius: 2px
+    }
+
+    .header .nav-phone label span {
+        top: 10px;
+        border-radius: 2px
+    }
+
+    .header .nav-phone ul {
+        position: fixed;
+        left: 100vw;
+        right: -100vw;
+        background-color: rgba(28, 20, 15, .8980392157);
+        z-index: 2;
+        flex-direction: column;
+        text-align: center;
+        font-size: 20px
+    }
+
+    .header .nav-phone ul li:not(.active) a:active {
+        color: #dc7d0e
+    }
+
+    .header .nav-phone ul li a {
+        display: inline-block;
+        min-width: 200px;
+        padding: 16px;
+        border-bottom: 2px solid #dc7d0e
+    }
+
+    .header .nav-phone ul li:last-child a {
+        border-bottom: none
+    }
+
+    .section-subscribe {
+        padding: 20px 0 20px
+    }
+
+    .section-subscribe-title {
+        font-size: 24px;
+        line-height: 1.3
+    }
+
+    .section-subscribe-description {
+        margin-bottom: 18px;
+        line-height: 1.3
+    }
+
+    .section-subscribe .subscribe-form .subscribe-info h2 {
+        font-size: 24px
+    }
+
+    .section-subscribe .subscribe-form .subscribe-info label {
+        font-size: 12px
+    }
+
+    .section-subscribe .subscribe-form .subscribe-input {
+        margin-top: 18px
+    }
+
+    .footer {
+        padding: 20px 0 0
+    }
+
+    .footer-content {
+        justify-content: center;
+        margin-bottom: 26px
+    }
+
+    .footer-content .footer-logo {
+        display: none
+    }
+
+    .footer-content .footer-about {
+        display: none
+    }
+
+    .footer-content .footer-contact {
+        display: none
+    }
+
+    .footer-content .footer-media img {
+        height: 100%
+    }
+
+    .modal {
+        top: 0;
+        width: 100%
+    }
+
+    .home-page .section-intro-inner .info-block {
+        max-width: 480px;
+        text-align: center;
+        margin: 0 auto
+    }
+
+    .home-page .section-intro-inner .info-block h3 {
+        font-size: 12px
+    }
+
+    .home-page .section-intro-inner .info-block h1 {
+        font-size: 35px
+    }
+
+    .home-page .section-intro-inner .info-block p {
+        line-height: 1.5;
+        margin-bottom: 12px
+    }
+
+    .home-page .section-intro-inner .joystick {
+        display: none
+    }
+
+    .home-page .section-trending {
+        padding: 20px 0
+    }
+
+    .home-page .section-trending .section-header {
+        margin-bottom: 30px
+    }
+
+    .home-page .section-trending .section-header h2 {
+        font-size: 24px
+    }
+
+    .home-page .section-trending .games-card {
+        width: 80%
+    }
+
+    .home-page .section-trending .games-card .card-info img {
+        width: 10%
+    }
+
+    .home-page .section-promo {
+        padding: 20px 0 40px
+    }
+
+    .home-page .section-promo-title {
+        font-size: 24px;
+        margin: 0 auto 16px
+    }
+
+    .home-page .section-promo-info {
+        margin-bottom: 28px
+    }
+
+    .home-page .section-promo-info h3 {
+        font-size: 22px;
+        margin-bottom: 12px
+    }
+
+    .home-page .section-promo-info p {
+        max-width: 450px;
+        line-height: 1.3
+    }
+
+    .home-page .section-promo .promo-img .dots {
+        width: 20%;
+        top: -36px;
+        right: 53px
+    }
+
+    .home-page .section-power {
+        padding: 20px 0
+    }
+
+    .home-page .section-power-title {
+        max-width: 468px;
+        font-size: 24px;
+        line-height: 1.3
+    }
+
+    .home-page .section-power-description {
+        max-width: 468px;
+        line-height: 1.3;
+        margin: 0 auto 30px
+    }
+
+    .home-page .section-power-abilities {
+        max-width: 468px
+    }
+
+    .home-page .section-power-abilities .abilities-card {
+        width: 30%
+    }
+
+    .home-page .section-power-abilities .abilities-card img:first-child {
+        max-width: 50%
+    }
+
+    .home-page .section-power-abilities .abilities-card span {
+        margin-bottom: 12px;
+        font-size: 12px
+    }
+
+    .home-page .section-projects {
+        padding: 20px 0
+    }
+
+    .home-page .section-projects-inner .projects-header {
+        max-width: 468px;
+        margin-bottom: 18px
+    }
+
+    .home-page .section-projects-inner .projects-header .projects-title {
+        font-size: 24px
+    }
+
+    .home-page .section-projects-inner .projects-preview {
+        margin-bottom: 36px;
+        justify-content: center
+    }
+
+    .home-page .section-projects-inner .projects-preview div:nth-child(n) {
+        width: 80%
+    }
+
+    .about-page .section-intro {
+        padding: 30px 0
+    }
+
+    .about-page .section-intro-inner {
+        flex-direction: column;
+        position: static;
+        gap: 30px;
+        text-align: center
+    }
+
+    .about-page .section-intro-inner .games {
+        position: static;
+        transform: none;
+        margin: 0 auto;
+        width: 300px
+    }
+
+    .about-page .section-work-with-us {
+        padding: 30px 0
+    }
+
+    .about-page .section-work-with-us-inner h3 {
+        margin-bottom: 26px
+    }
+
+    .about-page .section-work-with-us-inner .work-items {
+        flex-direction: column;
+        gap: 16px
+    }
+
+    .about-page .section-work-with-us-inner .work-items .work-item {
+        max-width: 418px;
+        padding: 40px 26px
+    }
+
+    .about-page .section-hero {
+        padding: 60px 0
+    }
+
+    .about-page .section-hero-inner {
+        flex-direction: column;
+        align-items: center
+    }
+
+    .about-page .section-hero-inner .hero-img {
+        width: 78%
+    }
+
+    .about-page .section-hero-inner .hero-info {
+        text-align: center;
+        width: 100%
+    }
+
+    .about-page .section-hero-inner .hero-info span {
+        line-height: 1.8
+    }
+
+    .about-page .section-hero-inner .hero-info h2 {
+        font-size: 24px;
+        line-height: 1.3
+    }
+
+    .about-page .section-hero-inner .hero-info p {
+        line-height: 1.8
+    }
+
+    .about-page .section-team .section-team-inner .team-members .team-member {
+        width: 80%
+    }
+}
